@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Site de Biologia</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Seção Hero (Imagem de fundo) -->
+    <header class="hero p-5">
+        <div class="container text-center text-white">
+            <h1 class="display-4">Explorando o Mundo da Biologia</h1>
+            <p class="lead">Descubra os mistérios da vida e da natureza com ciência, educação e diversão.</p>
+            <a href="#destaques" class="btn btn-primary btn-lg">Descubra Mais</a>
+        </div>
+    </header>
+
+    <!-- Seção Destaques -->
+    <section id="destaques" class="container my-5">
+        <h2 class="text-center mb-4">Destaques da Biologia</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/icon1.jpg" class="card-img-top" alt="DNA">
+                    <div class="card-body">
+                        <h5 class="card-title">Genética e DNA</h5>
+                        <p class="card-text">A biologia molecular nos ajuda a entender os processos de hereditariedade e a formação dos seres vivos.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/icon2.jpg" class="card-img-top" alt="Microscópio">
+                    <div class="card-body">
+                        <h5 class="card-title">Microscopia</h5>
+                        <p class="card-text">Estudo das células e organismos microscópicos através de potentes microscópios.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/icon3.jpg" class="card-img-top" alt="Planta">
+                    <div class="card-body">
+                        <h5 class="card-title">Botânica</h5>
+                        <p class="card-text">Estudo das plantas, suas funções e importância no ecossistema.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="container my-5">
+        <h2 class="text-center mb-4">Entre em Contato</h2>
+        <form>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Digite seu nome">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="Digite seu email">
+                    </div>
+                </div>
+            </div>
+            <div class="form-group mt-3">
+                <label for="mensagem">Mensagem</label>
+                <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg mt-3">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="text-center p-3">
+        <p>&copy; 2025 Biologia Educacional</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
